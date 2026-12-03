@@ -42,5 +42,9 @@ import { zufaelligesFreiesFeld } from '../welt';
 
 /** Legt eine neue Münze auf ein zufälliges freies Feld. */
 export function legeNeueMuenze(): void {
-  // TODO
+  const feld = zufaelligesFreiesFeld();
+
+  if (feld !== null) {
+    zustand.muenzen.push(feld);
+  }
 }

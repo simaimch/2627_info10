@@ -51,8 +51,21 @@ import { legeNeueMuenze } from './aufgabe11';
 
 /** Bewegt die Schlange auf das Feld neuerKopf. */
 export function bewegeSchlange(neuerKopf: number[]): void {
-  // TODO: Münzen einsammeln
+  const index = muenzIndex(neuerKopf);
 
-  zustand.schlange.unshift(neuerKopf);
-  zustand.schlange.pop();
+  if (index !== -1) {
+    // Münze entfernen
+    zustand.muenzen.splice(index, 1);
+
+    // Punktzahl erhöhen
+    zustand.punkte += 1;
+
+    // Neue Münze platzieren
+    zustand.schlange.unshift(neuerKopf);
+    legeNeueMuenze();
+  } else {
+    // Normal bewegen: Kopf vorne hinzufügen, Schwanz hinten entfernen
+    zustand.schlange.unshift(neuerKopf);
+    zustand.schlange.pop();
+  }
 }

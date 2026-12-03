@@ -45,6 +45,11 @@ import { gleichesFeld } from './aufgabe06';
 
 /** Position der Münze auf dem Feld in zustand.muenzen, oder -1. */
 export function muenzIndex(feld: number[]): number {
-  // TODO
+  for (let i = 0; i < zustand.muenzen.length; i++) {
+    if (gleichesFeld(feld, zustand.muenzen[i])) {
+      return i;
+    }
+  }
+
   return -1;
 }

@@ -40,11 +40,11 @@
 // =====================================================================
 
 /** Anzahl der Zeilen der Spielwelt */
-export let hoehe = 20;
+export let hoehe = 18;
 /** Anzahl der Spalten der Spielwelt */
-export let breite = 20;
+export let breite = 18;
 /** Zeit zwischen zwei Schritten der Schlange in Millisekunden */
-export let schrittDauerMs = 150;
+export let schrittDauerMs = 200;
 /** Kleinste und größte Anzahl an Münzen (zufällig dazwischen) */
 export let minMuenzen = 3;
-export let maxMuenzen = 8;
+export let maxMuenzen = 5;
