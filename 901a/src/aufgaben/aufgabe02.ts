@@ -52,10 +52,10 @@ export function naechstesFeld(feld: number[], richtung: string): number[] {
   if (richtung === 'links') {
     return [zeile, spalte - 1];
   }
-  if (richtung === 'oben') {
+  if (richtung === 'hoch') {
     return [zeile - 1, spalte];
   }
-  if (richtung === 'unten') {
+  if (richtung === 'runter') {
     return [zeile + 1, spalte];
   }
 

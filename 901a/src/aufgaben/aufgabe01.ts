@@ -46,8 +46,8 @@ export let breite = 30;
 /** Zeit zwischen zwei Schritten der Schlange in Millisekunden */
 export let schrittDauerMs = 300;
 /** Kleinste und größte Anzahl an Münzen (zufällig dazwischen) */
-export let minMuenzen = 11;
-export let maxMuenzen = 10;
+export let minMuenzen = 10;
+export let maxMuenzen = 11;
 /** je höher die minMuenzen desto mehr münzen sind am anfang des spieles gespawned
  * und als wir die maxMuenzen erhöhten dessto mehr sind bis zum ende des spiels gespawned
  */

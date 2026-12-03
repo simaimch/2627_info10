@@ -62,7 +62,7 @@ export function tasteRunter(): void {
 }
 
 export function tasteLinks(): void {
-  if (zustamd.gameOver) {
+  if (zustand.gameOver) {
     return;
   }
   if (zustand.richtung !== 'rechts') {
