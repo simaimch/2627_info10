@@ -46,5 +46,8 @@ import { hoehe, breite } from './aufgabe01';
 /** Liegt das Feld innerhalb der Spielwelt? */
 export function imSpielfeld(feld: number[]): boolean {
   // TODO
-  return true;
+ const zeile = feld[0]
+ const spalte = feld[1]
+
+ return zeile >= 0 && zeile < hoehe && spalte >= breite;
 }
