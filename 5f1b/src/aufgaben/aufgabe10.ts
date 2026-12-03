@@ -44,15 +44,11 @@ import { zustand } from '../zustand';
 import { gleichesFeld } from './aufgabe06';
 
 /** Position der Münze auf dem Feld in zustand.muenzen, oder -1. */
-export function muenzIndex(feld: number[]): number;
-{
-  const muenzIndex = zustand.muenzen.findIndex((muenze) =>
-    gleichesFeld(neuerKopf, muenze)
-  );
-  const muenzeGefunden = muenzIndex !== -1;
-  zustand.schlange.unshift(neuerKopf);
-  if (muenzeGefunden) {
-    zustand.muenzen.splice(muenzIndex, 1);
-    zustand.punkte++;
+export function muenzIndex(feld: number[]): number {
+  for (let i = 0; i < zustand.muenzen.length; i++) {
+    if (gleichesFeld(feld, zustand.muenzen[i])) {
+      return i;
+    }
   }
+  return -1;
 }
