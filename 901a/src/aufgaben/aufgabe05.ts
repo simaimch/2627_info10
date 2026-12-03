@@ -31,7 +31,8 @@ import { zustand } from '../zustand';
 import { neuesSpiel } from '../welt';
 
 export function tasteLeertaste(): void {
-  if (zustand.game0ver) {
+
+  if (zustand.gameOver) {
     neuesSpiel();
   } 
 }

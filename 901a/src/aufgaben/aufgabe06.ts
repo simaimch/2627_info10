@@ -39,6 +39,5 @@
 
 /** Sind a und b dasselbe Feld? */
 export function gleichesFeld(a: number[], b: number[]): boolean {
-  
   return a[0] == b[0] && a[1] === b[1];
 }
