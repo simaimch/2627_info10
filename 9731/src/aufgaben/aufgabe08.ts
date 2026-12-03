@@ -48,7 +48,7 @@ import { gleichesFeld } from './aufgabe06';
 /** Ist das Feld Teil der Schlange? */
 export function istSchlange(feld: number[]): boolean {
   for (const teil of zustand.schlange) {
-    // TODO
+    if(gleichesfeld(teil, feld) 
   }
   return false;
 }
